@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Gooey Lab — cookie stack landing page</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#24140c}
+a{color:#f4ead8;text-decoration:none}a:hover{color:#e8a862}
+.gl-frame{background-size:400% 300%;background-repeat:no-repeat}
+.gl-s0{background-image:url(./assets/abd0ad9d852440f0446e2612dedba23c.webp)}.gl-s1{background-image:url(./assets/7ee9b73aaa5fa63499ec4a1eba9838d9.webp)}.gl-s2{background-image:url(./assets/68eea6263ca879c5b38920831fc47286.webp)}.gl-s3{background-image:url(./assets/76c413488cc91e0a31b10bb7c8c67fa7.webp)}.gl-s4{background-image:url(./assets/fcaa17ac0c4604df4a7f205ed9ae8cf7.webp)}.gl-s5{background-image:url(./assets/6d8fc183ce78d8ee051de63047041cae.webp)}.gl-s6{background-image:url(./assets/6a23a4b57af3945f02d175ecacf93be1.webp)}.gl-s7{background-image:url(./assets/efa335aa3f9d3bd752527d8035dd462e.webp)}
+@media (max-width:620px){.gl-navlinks{display:none !important}}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #f4ead8; background: #24140c; min-height: 100vh">
+
+<header style="position: sticky; top: 0; z-index: 20; height: 72px; box-sizing: border-box; padding: 0 32px; display: flex; align-items: center; justify-content: space-between; gap: 24px; background: #24140cee; border-bottom: 1px solid #4a3020">
+<a href="#top" style="display: flex; flex-direction: column; line-height: 1">
+<span style="font-family: Anton, Impact, sans-serif; font-size: 26px; letter-spacing: 1px">GOOEY LAB</span>
+<span style="font-size: 11px; letter-spacing: 3px; color: #d9c6a8">COOKIE STACKS</span>
+</a>
+<nav class="gl-navlinks" aria-label="Main" style="display: flex; gap: 32px; font-size: 15px; font-weight: 500">
+<a href="#flavors">Flavors</a>
+<a href="#how">How it's made</a>
+<a href="#story">Story</a>
+</nav>
+<a href="#flavors" style="min-height: 44px; display: flex; align-items: center; padding: 0 22px; border-radius: 999px; background: {{accent}}; color: #24140c; font-weight: 600; font-size: 15px">Order now</a>
+</header>
+
+<section id="gl-scroll" style="height: 2600px; position: relative; background: #e4dbc0; color: #24140c" aria-label="How it's made">
+<span id="how"></span>
+<div aria-hidden="true" style="position: absolute; top: 0; left: 0; overflow: hidden; width: 2px; height: 2px"><div class="gl-frame gl-s0" style="position: absolute; width: 2px; height: 2px; opacity: .01"></div><div class="gl-frame gl-s1" style="position: absolute; width: 2px; height: 2px; opacity: .01"></div><div class="gl-frame gl-s2" style="position: absolute; width: 2px; height: 2px; opacity: .01"></div><div class="gl-frame gl-s3" style="position: absolute; width: 2px; height: 2px; opacity: .01"></div><div class="gl-frame gl-s4" style="position: absolute; width: 2px; height: 2px; opacity: .01"></div><div class="gl-frame gl-s5" style="position: absolute; width: 2px; height: 2px; opacity: .01"></div><div class="gl-frame gl-s6" style="position: absolute; width: 2px; height: 2px; opacity: .01"></div><div class="gl-frame gl-s7" style="position: absolute; width: 2px; height: 2px; opacity: .01"></div></div>
+<div style="position: sticky; top: 72px; height: 640px; box-sizing: border-box; max-width: 1280px; margin: 0 auto; padding: 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 32px">
+
+<div style="flex: 1 1 320px; max-width: 440px; min-width: 0">
+<div style="height: 4px; background: #d3c5a6; border-radius: 2px; margin-bottom: 28px; overflow: hidden">
+<div style="height: 4px; width: {{barW}}; background: #24140c"></div>
+</div>
+<div style="position: relative; height: 290px">
+<sc-for list="{{chapters}}" as="c" hint-placeholder-count="4">
+<div aria-hidden="{{c.hidden}}" style="position: absolute; inset: 0; {{c.style}}">
+<p style="margin: 0 0 12px; font-size: 13px; letter-spacing: 3px; font-weight: 600; color: #7a4416">{{c.eyebrow}}</p>
+<h2 style="margin: 0 0 18px; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: 72px; line-height: .95; letter-spacing: .5px">{{c.title}}</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.55; color: #4a3424; max-width: 400px">{{c.body}}</p>
+</div>
+</sc-for>
+</div>
+<div style="display: flex; gap: 10px; margin-top: 8px" aria-hidden="true">
+<sc-for list="{{dots}}" as="d" hint-placeholder-count="4">
+<span style="height: 10px; border-radius: 5px; {{d.style}}"></span>
+</sc-for>
+</div>
+</div>
+
+<div role="img" aria-label="A cookie stack assembling: cookie, dark chocolate, toasted marshmallow, top cookie, then melting" class="gl-frame gl-s{{sheet}}" style="flex: 1 1 520px; max-width: 760px; aspect-ratio: 16 / 9; background-position: {{bgPos}}; -webkit-mask-image: radial-gradient(ellipse 58% 62% at 50% 55%, #000 50%, transparent 100%); mask-image: radial-gradient(ellipse 58% 62% at 50% 55%, #000 50%, transparent 100%)"></div>
+
+</div>
+</section>
+
+<section id="flavors" style="background: #f4ead8; color: #24140c; padding: 104px 24px">
+<div style="max-width: 1200px; margin: 0 auto">
+<p style="margin: 0 0 10px; font-size: 13px; letter-spacing: 3px; font-weight: 600; color: #8a4f1c">THE MENU</p>
+<h2 style="margin: 0 0 48px; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: 64px; line-height: 1">PICK YOUR STACK.</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px">
+<article style="background: #fffaf1; border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
+<img src="./assets/0efb02ff4a4e0db53886aaff2f995540.webp" alt="The Classic Stack cookie with toasted marshmallow and dark chocolate chunks" style="width: 100%; height: 200px; object-fit: contain">
+<h3 style="margin: 0; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: 32px">THE CLASSIC STACK</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #5a4030">Brown-butter cookie, dark chocolate, toasted marshmallow.</p>
+<div style="display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: 8px">
+<span style="font-weight: 600; font-size: 18px">[YOUR PRICE]</span>
+<button type="button" style="min-height: 44px; padding: 0 20px; border: 0; border-radius: 999px; background: #24140c; color: #f4ead8; font: 600 15px Inter, sans-serif; cursor: pointer">Add</button>
+</div>
+</article>
+<article style="background: #fffaf1; border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
+<img src="./assets/774a68038ea2e35dfb1b85ba3a356bb2.webp" alt="Salted caramel cookie with a caramel ribbon and flaky salt" style="width: 100%; height: 200px; object-fit: contain">
+<h3 style="margin: 0; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: 32px">SALTED CARAMEL</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #5a4030">Caramel ribbon in the middle, flaky salt on top.</p>
+<div style="display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: 8px">
+<span style="font-weight: 600; font-size: 18px">[YOUR PRICE]</span>
+<button type="button" style="min-height: 44px; padding: 0 20px; border: 0; border-radius: 999px; background: #24140c; color: #f4ead8; font: 600 15px Inter, sans-serif; cursor: pointer">Add</button>
+</div>
+</article>
+<article style="background: #fffaf1; border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
+<img src="./assets/b14324308a252858bd1df83d84b5235f.webp" alt="Double dark cocoa cookie with dark chocolate chunks" style="width: 100%; height: 200px; object-fit: contain">
+<h3 style="margin: 0; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: 32px">DOUBLE DARK</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #5a4030">Cocoa dough and dark chocolate chunks, for the serious ones.</p>
+<div style="display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: 8px">
+<span style="font-weight: 600; font-size: 18px">[YOUR PRICE]</span>
+<button type="button" style="min-height: 44px; padding: 0 20px; border: 0; border-radius: 999px; background: #24140c; color: #f4ead8; font: 600 15px Inter, sans-serif; cursor: pointer">Add</button>
+</div>
+</article>
+</div>
+</div>
+</section>
+
+<section id="story" style="padding: 112px 24px; background: #3a2214">
+<div style="max-width: 900px; margin: 0 auto; text-align: center">
+<p style="margin: 0 0 12px; font-size: 13px; letter-spacing: 3px; font-weight: 600; color: #e8a862">OUR STORY</p>
+<h2 style="margin: 0 0 24px; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: 72px; line-height: 1">SMALL BATCHES. BAKED DAILY.</h2>
+<p style="margin: 0 auto 36px; font-size: 19px; line-height: 1.6; color: #e3d4bc; max-width: 640px">Gooey Lab started with one question: what if a cookie and a s'more were the same thing? Every stack is built by hand, the morning it's sold.</p>
+<a href="#flavors" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 999px; background: {{accent}}; color: #24140c; font-weight: 600; font-size: 16px">See the menu</a>
+</div>
+</section>
+
+<footer style="padding: 64px 24px 40px; border-top: 1px solid #4a3020">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px">
+<div style="flex: 1 1 320px">
+<p style="margin: 0 0 6px; font-family: Anton, Impact, sans-serif; font-size: 30px">GOOEY LAB</p>
+<p style="margin: 0; color: #d9c6a8; font-size: 15px">[YOUR ADDRESS] · [YOUR HOURS]</p>
+</div>
+<form style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 10px">
+<label for="gl-email" style="font-size: 15px; font-weight: 600">Get first dibs on new flavors</label>
+<div style="display: flex; gap: 10px; flex-wrap: wrap">
+<input id="gl-email" type="email" placeholder="you@email.com" style="flex: 1 1 200px; min-height: 48px; box-sizing: border-box; padding: 0 18px; border-radius: 999px; border: 1px solid #6b4a34; background: #2e1a10; color: #f4ead8; font: 15px Inter, sans-serif">
+<button type="button" style="min-height: 48px; padding: 0 24px; border: 0; border-radius: 999px; background: {{accent}}; color: #24140c; font: 600 15px Inter, sans-serif; cursor: pointer">Sign up</button>
+</div>
+</form>
+</div>
+<p style="max-width: 1200px; margin: 48px auto 0; font-size: 13px; color: #b8a184">Demo site for a fictional brand.</p>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#e8a862","options":["#e8a862","#f2c94c","#e07a5f","#f4ead8"]},"$preview":{"width":1440,"height":4300}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { p: 0, reduce: false };
+  }
+  componentDidMount() {
+    this.mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+    this.onMq = () => this.setState({ reduce: this.mq.matches });
+    this.onMq();
+    if (this.mq.addEventListener) this.mq.addEventListener('change', this.onMq);
+    this.onScroll = () => {
+      if (this.raf) return;
+      this.raf = requestAnimationFrame(() => {
+        this.raf = null;
+        const el = document.getElementById('gl-scroll');
+        if (!el) return;
+        const r = el.getBoundingClientRect();
+        const span = r.height - 640;
+        const p = Math.max(0, Math.min(1, (72 - r.top) / span));
+        if (Math.abs(p - this.state.p) > 0.002) this.setState({ p });
+      });
+    };
+    window.addEventListener('scroll', this.onScroll, { passive: true });
+    window.addEventListener('resize', this.onScroll);
+    this.onScroll();
+  }
+  componentWillUnmount() {
+    window.removeEventListener('scroll', this.onScroll);
+    window.removeEventListener('resize', this.onScroll);
+    if (this.mq && this.mq.removeEventListener) this.mq.removeEventListener('change', this.onMq);
+    if (this.raf) cancelAnimationFrame(this.raf);
+  }
+  renderVals() {
+    const p = this.state.p || 0;
+    const reduce = this.state.reduce;
+    const frame = Math.round(p * 95);
+    const sheet = Math.floor(frame / 12), k = frame % 12;
+    const bgPos = ((k % 4) / 3 * 100) + '% ' + (Math.floor(k / 4) / 2 * 100) + '%';
+    const active = p < 0.12 ? 0 : p < 0.26 ? 1 : p < 0.5 ? 2 : 3;
+    const accent = this.props.accent ?? '#e8a862';
+    const data = [
+      ['01 — THE BASE', 'BAKED GOLDEN.', 'A brown-butter dough, rested overnight and baked until the edges crackle.'],
+      ['02 — THE CORE', 'CHOCOLATE AT HEART.', 'A thick square of dark chocolate, laid on while the cookie is still warm.'],
+      ['03 — THE TOP', 'TOASTED, NOT BURNT.', 'A hand-torched marshmallow: golden outside, soft all the way through.'],
+      ['04 — THE STACK', 'ONE BITE. ALL MELT.', 'Pressed together and served warm, so everything meets in the middle.']
+    ];
+    const tr = reduce ? 'none' : 'opacity .45s ease, transform .45s ease';
+    const chapters = data.map((d, i) => ({
+      eyebrow: d[0], title: d[1], body: d[2],
+      hidden: i !== active,
+      style: 'transition: ' + tr + '; opacity: ' + (i === active ? 1 : 0) +
+        '; transform: translateY(' + (i === active ? 0 : (i < active ? -28 : 28)) + 'px)'
+    }));
+    const dots = data.map((d, i) => ({
+      style: 'width: ' + (i === active ? 28 : 10) + 'px; background: ' +
+        (i <= active ? '#24140c' : '#cdbf9f') + '; transition: ' + (reduce ? 'none' : 'width .3s')
+    }));
+    return {
+      accent,
+      chapters,
+      dots,
+      barW: Math.round(p * 100) + '%',
+      sheet,
+      bgPos
+    };
+  }
+}
+</script>
+</body>
+</html>
